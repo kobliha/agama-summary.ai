@@ -1,0 +1,6 @@
+# Temporary data files from scripts/collect_activity.sh
+agama-*.json
+
+# Generated summaries (keep only the directory)
+summaries/*
+!summaries/.gitkeep
