@@ -4,3 +4,7 @@ agama-*.json
 # Generated summaries (keep only the directory)
 summaries/*
 !summaries/.gitkeep
+
+# Never commit secrets (the token lives in secrets/github-ro-token.txt)
+secrets/*
+!secrets/.gitignore

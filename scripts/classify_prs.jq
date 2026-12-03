@@ -1,7 +1,7 @@
 # Add a "branch" object to every merged PR, saying which release stream it belongs to.
 # Rules are documented in references/branches.md; keep both in sync.
 #
-# Input:  array of PRs from `gh pr list --json ...,baseRefName,headRefName`
+# Input:  array of PRs from collect_activity.py (with baseRefName, headRefName)
 # Output: the same array, each PR with
 #   .branch = {base, head, stream, product_version, cc_match}
 #   stream: "development"      merged to master (next release)
