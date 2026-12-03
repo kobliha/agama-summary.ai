@@ -30,7 +30,7 @@ Changes merged into `master`, grouped by area. Leave out areas with no changes.
 
 - ...
 
-## Quarterly Update for SLES 16.0: Common Criteria
+## Support for Common Criteria in SLES 16.0
 
 New Common Criteria development delivered to SLES 16.0. Leave out this section if empty.
 
@@ -50,5 +50,5 @@ Thanks to everyone who contributed this month: {{handles}}
 
 ## Statistics
 
-- Merged pull requests: {{N}} (development {{N}}, maintenance {{N}}, quarterly update {{N}}, feature branches {{N}})
+- Merged pull requests: {{N}} (development {{N}}, maintenance {{N}}, Support for Common Criteria in SLES 16.0 {{N}}, feature branches {{N}})
 - New issues: {{N}}

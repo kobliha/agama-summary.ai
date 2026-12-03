@@ -10,11 +10,11 @@ and this document in sync.
 
 Update this table when a product version is released or a new one starts.
 
-| Branch                 | Product                       | Stream        |
-|------------------------|-------------------------------|---------------|
-| `master`               | SLES 16.2 (in development)    | development   |
-| branches with `16.1`   | SLES 16.1                     | maintenance   |
-| branches with `16.0`   | SLES 16.0                     | maintenance   |
+| Branch                         | Product                    | Stream      |
+|--------------------------------|----------------------------|-------------|
+| `master`                       | SLES 16.2 (in development) | development |
+| branches with `16.1`           | SLES 16.1                  | maintenance |
+| `SLE-16`, branches with `16.0` | SLES 16.0                  | maintenance |
 
 ## Rules
 
@@ -22,10 +22,10 @@ Update this table when a product version is released or a new one starts.
    release. The table above says which product version that is. When it is released,
    it gets a maintenance branch and `master` moves on to the next version.
 2. **A branch that names a released version → maintenance.** Any branch whose name
-   contains a product version, such as `16.0` or `16.1`, maintains that SLES version.
+   contains a product version, such as `16.0` (including `SLE-16`) or `16.1`, maintains that SLES version.
    The same applies to future versions (`16.2`, `16.3`, `17.x`, ...). Only versions
    with a major of 16 or higher count, so `rust-1.80` is not a product branch.
-3. **Exception: Common Criteria on 16.0 → quarterly update.** A PR merged into a
+3. **Exception: Common Criteria on 16.0 → "Support for Common Criteria in SLES 16.0".** A PR merged into a
    `16.0` branch that mentions Common Criteria (CC) is new development delivered to
    SLES 16.0 through a Quarterly Update, not maintenance. The script flags these
    with `.branch.cc_match`. It looks for "Common Criteria" in any case, or "CC" as an

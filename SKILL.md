@@ -55,7 +55,7 @@ calendar month.
    in later commands. If the collector fails, delete the file right away.
 
 2. **Group the changes.** First sort the merged PRs by release stream (development,
-   maintenance per product version, quarterly update), using `.branch.stream` and
+   maintenance per product version, Support for Common Criteria in SLES 16.0), using `.branch.stream` and
    [references/branches.md](references/branches.md). Then, within each stream, sort
    them into themes such as the web UI, CLI, storage, software, network,
    localization, infrastructure/CI, and docs. Leave out trivial changes (dependency
